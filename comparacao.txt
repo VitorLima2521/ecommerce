@@ -1,0 +1,1 @@
+No passo 4 a gente criou a primeira versão de um produto no caso a primeira Tag a 1.0.0 no passo 5 tivemos que alterar o produto com isso tivemos que muda a versão do produto no caso apagando o ultima linha de código que subimos com a tag 1.0.1 que vai com as alterações.
